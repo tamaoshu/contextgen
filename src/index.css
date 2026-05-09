@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/* Small global tweaks for this MVP */
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+}
